@@ -1,0 +1,11 @@
+# Nombre y descripción de tu página
+title: Mi Portafolio
+description: Desarrollador Web
+author: Gustavo Rodrituez
+
+# El tema visual (opcional, pero le da estilo)
+theme: jekyll-theme-minimal
+
+# INCLUIR SVG:
+include:
+  - "*.svg"
