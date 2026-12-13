@@ -45,7 +45,7 @@
 
 <div align="center">
  <a href="https://www.linkedin.com/in/grodriguez-it/" target="blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" style="height: 3rem"/></a>
- <a href="mailto:grodriguez.itnetwork@gmail.com" target="blank"><img src="https://github.com/mahiiverse1/mahiiverse1/blob/main/Gmail_Logo_256px.png" style="height: 3rem"/></a>
+ <a href="mailto:grodriguez.itnetwork@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/mahiiverse1/mahiiverse1/main/Gmail_Logo_256px.png" style="height: 3rem" alt="Gmail" /></a>
  <a href="https://grodriguez.vercel.app/" target="blank"><img src="https://img.icons8.com/?size=100&id=103413&format=png&color=000000" style="height: 3rem"/></a>
 </div>
 
