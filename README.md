@@ -21,15 +21,19 @@
 <div>
 <h3 align="center">Lenguajes y Herramientas:</h3>  
 <p align="center">
+  <!-- Primera fila -->
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/html5/html5-original.svg" style="height: 4rem" alt="HTML5" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/git/git-original.svg" style="height: 4rem" alt="Git" />
-  <img src="https://images.icon-icons.com/3685/PNG/512/github_logo_icon_229278.png" style="height: 4rem" alt="Icono" />
+  <img src="https://img.icons8.com/?size=100&id=d7iNUYuimOnF&format=png&color=FFFFFF" style="height: 4rem" alt="Icono" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/githubactions/githubactions-original.svg" style="height: 4rem" alt="GitHub Actions" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/docker/docker-original.svg" style="height: 4rem" alt="Docker" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/python/python-original.svg" style="height: 4rem" alt="Python" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/replit/replit-original.svg" style="height: 4rem" alt="Replit" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/notion/notion-original.svg" style="height: 4rem" alt="Notion" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/canva/canva-original.svg" style="height: 4rem" alt="Canva" /><br>
+    <!-- Segunda fila -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ansible/ansible-original.svg" style="height: 4rem" alt="Ansible" />
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" style="height: 4rem" alt="n8n" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/windows11/windows11-original.svg" style="height: 4rem" alt="Windows 11" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/linux/linux-original.svg" style="height: 4rem" alt="Linux" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/archive/0/08/20180706165324%21Cisco_logo_blue_2016.svg" style="height: 4rem" alt="Cisco" />
